@@ -68,6 +68,7 @@ rfm_ref = pd.read_csv('rfm_clusters.csv', index_col=0)
 # ---------------------
 st.set_page_config(page_title="🛍 Shopper Spectrum", layout="centered")
 st.title("Shopper Spectrum")
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 tab1, tab2 = st.tabs(["🔁 Product Recommendation", "🎯 Customer Segmentation"])
 
 # ---------------------
