@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 174" width="960" height="174" role="img" aria-labelledby="title description" color="#F3FCFC">
+<title id="title">Shopper Spectrum workflow</title>
+<desc id="description">Product lookup by similarity and customer clustering from scaled RFM inputs</desc>
+<rect x="0" y="0" width="960" height="174" rx="18" fill="#0E303B" opacity="1"/>
+<style>@media (prefers-reduced-motion: no-preference){@keyframes reveal{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}.trace{stroke-dasharray:900;animation:reveal 3s ease-out both}}</style>
+<text x="149" y="52" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#F3FCFC" text-anchor="middle">Product name</text>
+<text x="479" y="52" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#F3FCFC" text-anchor="middle">Similarity matrix</text>
+<text x="809" y="52" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#F3FCFC" text-anchor="middle">Related items</text>
+<path d="M272 44h46m-10 -9l10 9 -10 9" stroke="#7DE7CE" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M606 44h46m-10 -9l10 9 -10 9" stroke="#7DE7CE" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="149" y="132" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#F3FCFC" text-anchor="middle">RFM inputs</text>
+<text x="479" y="132" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#F3FCFC" text-anchor="middle">Scaler &amp; K-means</text>
+<text x="809" y="132" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#F3FCFC" text-anchor="middle">Cluster ID</text>
+<path d="M272 124h46m-10 -9l10 9 -10 9" stroke="#7DE7CE" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M606 124h46m-10 -9l10 9 -10 9" stroke="#7DE7CE" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="trace" d="M35 83H925" stroke="#7DE7CE" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

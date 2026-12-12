@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title description" color="#F3FCFC">
+<title id="title">Shopper Spectrum</title>
+<desc id="description">Find related products and segment customers. · Streamlit · pandas · scikit-learn</desc>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="#0E303B" opacity="1"/>
+<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2=".34"><stop stop-color="#0E303B"/><stop offset="1" stop-color="#124c4b"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="url(#wash)" opacity="1"/>
+<path d="M485 275l435 -251M485 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M525 275l435 -251M525 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 275l435 -251M565 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605 275l435 -251M605 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645 275l435 -251M645 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M685 275l435 -251M685 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725 275l435 -251M725 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 275l435 -251M765 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M805 275l435 -251M805 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M845 275l435 -251M845 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M885 275l435 -251M885 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M925 275l435 -251M925 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M965 275l435 -251M965 0l475 275" stroke="#7DE7CE" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle opacity=".35" cx="775" cy="138" r="126" stroke="#7DE7CE" fill="none" stroke-width="1"/>
+<circle opacity=".55" cx="775" cy="138" r="112" stroke="#7DE7CE" fill="#0E303B" stroke-width="1"/>
+<circle cx="845" cy="242" r="4" stroke="#7DE7CE" fill="#7DE7CE" stroke-width="1"/>
+<circle cx="668" cy="205" r="4" stroke="#7DE7CE" fill="#7DE7CE" stroke-width="1"/>
+<circle cx="751" cy="14" r="4" stroke="#7DE7CE" fill="#7DE7CE" stroke-width="1"/>
+<path d="M40 45H68" stroke="#7DE7CE" stroke-width="4" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="52" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#7DE7CE" text-anchor="start">BASKET MAP</text>
+<text x="40" y="139" font-family="Arial, sans-serif" font-size="57" font-weight="700" fill="#F3FCFC" text-anchor="start">Shopper Spectrum</text>
+<text x="40" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#DFECF1" text-anchor="start">Find related products and segment customers.</text>
+<rect x="40" y="207" width="134.2" height="39" rx="18" fill="#7DE7CE" opacity="0.13"/>
+<text x="107.1" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#7DE7CE" text-anchor="middle">Streamlit</text>
+<rect x="184.2" y="207" width="98.80000000000001" height="39" rx="18" fill="#7DE7CE" opacity="0.13"/>
+<text x="233.6" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#7DE7CE" text-anchor="middle">pandas</text>
+<rect x="293.0" y="207" width="169.60000000000002" height="39" rx="18" fill="#7DE7CE" opacity="0.13"/>
+<text x="377.8" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#7DE7CE" text-anchor="middle">scikit-learn</text>
+<g transform="translate(650 56) scale(0.99)">
+<g opacity=".17"><path d="M27 46H46L69 135H177L198 69H58M83 89H174M86 110H133M119 135V69" stroke="#7DE7CE" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82" cy="153" r="11" stroke="#7DE7CE" fill="#0E303B" stroke-width="3"/>
+<circle cx="165" cy="153" r="11" stroke="#7DE7CE" fill="#0E303B" stroke-width="3"/>
+<rect x="103" y="16" width="31" height="31" rx="5" fill="#F3FCFC" opacity="0.4"/>
+<rect x="141" y="29" width="31" height="31" rx="16" fill="#F3FCFC" opacity="0.63"/>
+<rect x="179" y="16" width="31" height="31" rx="5" fill="#F3FCFC" opacity="0.8600000000000001"/>
+<circle cx="219" cy="115" r="20" stroke="#7DE7CE" fill="#0E303B" stroke-width="3"/>
+</g></g>
+<g transform="translate(646 49) scale(0.99)">
+<path d="M27 46H46L69 135H177L198 69H58M83 89H174M86 110H133M119 135V69" stroke="#7DE7CE" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82" cy="153" r="11" stroke="#7DE7CE" fill="#0E303B" stroke-width="3"/>
+<circle cx="165" cy="153" r="11" stroke="#7DE7CE" fill="#0E303B" stroke-width="3"/>
+<rect x="103" y="16" width="31" height="31" rx="5" fill="#F3FCFC" opacity="0.4"/>
+<rect x="141" y="29" width="31" height="31" rx="16" fill="#F3FCFC" opacity="0.63"/>
+<rect x="179" y="16" width="31" height="31" rx="5" fill="#F3FCFC" opacity="0.8600000000000001"/>
+<circle cx="219" cy="115" r="20" stroke="#7DE7CE" fill="#0E303B" stroke-width="3"/>
+</g>
+</svg>
